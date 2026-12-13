@@ -1,0 +1,4 @@
+ss_group,n pairs,FASPR,MODELLER,AlphaFold 3,OpenMM MD
+Helix,10,0.488,0.555,0.401,1.072
+Loop/Coil,15,0.556,0.643,0.752,1.208
+Sheet,6,0.613,0.588,0.566,0.921

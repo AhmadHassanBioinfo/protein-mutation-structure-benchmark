@@ -1,0 +1,3 @@
+exposure,n pairs,FASPR,MODELLER,AlphaFold 3,OpenMM MD
+Buried,14,0.544,0.606,0.523,1.158
+Exposed,17,0.547,0.59,0.624,0.982

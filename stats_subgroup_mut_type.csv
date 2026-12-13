@@ -1,0 +1,4 @@
+mut_type,n pairs,FASPR,MODELLER,AlphaFold 3,OpenMM MD
+Alanine Scan (X->A),9,0.417,0.427,0.406,0.837
+Conservative,8,0.883,1.367,1.28,1.437
+Non-Conservative,14,0.545,0.691,0.581,1.063
