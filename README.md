@@ -14,8 +14,8 @@ A curated benchmark of 31 paired wild-type (WT) and single-site mutant X-ray cry
 | `Mutation_Structure_Benchmark_Report_corrected.pdf` / `.docx` | Written report |
 | `FINAL_benchmark_dataset.csv` | The 31 WT/MT pairs with sequences and structural annotations |
 | `benchmark_results_per_pair.csv` | RMSD of every method on every pair |
-| `stats/` | Median/CI/success-rate tables, pairwise tests and subgroup tables |
-| `figures/` | Dataset statistics and benchmark comparison figures |
+| `stats_*.csv` | Median/CI/success-rate tables, pairwise tests and subgroup tables |
+| `Fig1_Dataset_Statistics.png`, `benchmark_comparison.png`, `median_rmsd_bars.png` | Dataset statistics and benchmark comparison figures |
 
 ## Data
 
